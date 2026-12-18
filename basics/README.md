@@ -21,7 +21,7 @@ filesystem, manipulating files and working with commands.
 | `11-lists` | Lists all files (including hidden ones) in the current directory, the parent directory and `/boot`, in long format. |
 | `12-file_type` | Prints the type of the file named `iamafile` in `/tmp`. |
 | `13-symbolic_link` | Creates a symbolic link `__ls__` in the current directory pointing to `/bin/ls`. |
-| `14-copy_html` | Copies all HTML files from the current directory to the parent directory, only if they are new or newer there. |
+| `14-copy_html` | Copies all HTML files from the current directory to the parent directory, only if they do not exist there or are newer than the copies there. |
 | `15-lets_move` | Moves all files whose names start with an uppercase letter to `/tmp/u`. |
 | `16-clean_emacs` | Deletes all files in the current directory whose names end with `~`. |
-| `17-make_me_a_tree` | Creates the directories `welcome/`, `welcome/to/` and `welcome/to/school` in the current directory. |
+| `17-tree` | Creates the directories `welcome/`, `welcome/to/` and `welcome/to/school` in the current directory. |
