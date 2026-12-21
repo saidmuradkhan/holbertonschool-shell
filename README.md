@@ -6,6 +6,7 @@ Each project lives in its own directory with a README describing its scripts.
 ## Projects
 
 - [basics](./basics) - Shell basics: navigating the filesystem, looking around, and manipulating files with commands such as `pwd`, `ls`, `cd`, `mkdir`, `mv`, `rm`, `cp`, `ln` and `file`.
+- [permissions](./permissions) - Shell permissions: users, groups, and changing file modes and ownership with `chmod`, `chown`, `chgrp` and `su`.
 
 ## Requirements
 
